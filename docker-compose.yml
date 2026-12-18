@@ -6,7 +6,7 @@ name: threatlens
 
 services:
   memgraph:
-    image: memgraph/memgraph-mage:3.14.0
+    image: memgraph/memgraph-mage:3.15.0
     restart: unless-stopped
     ports:
       - "127.0.0.1:${MEMGRAPH_PORT:-7687}:7687"
@@ -41,7 +41,7 @@ services:
 
   # Disposable Memgraph for automated tests (no volume). Start with `--profile test`.
   memgraph-test:
-    image: memgraph/memgraph-mage:3.14.0
+    image: memgraph/memgraph-mage:3.15.0
     profiles: [test]
     ports:
       - "127.0.0.1:7688:7687"
