@@ -55,7 +55,7 @@ services:
 
   # Applies database/migrations to PostgreSQL: `docker compose --profile migrate run --rm flyway`
   flyway:
-    image: flyway/flyway:13.13.0
+    image: flyway/flyway:13.15.0
     profiles: [migrate]
     depends_on:
       postgres:
