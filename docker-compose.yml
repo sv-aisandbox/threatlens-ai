@@ -72,7 +72,7 @@ services:
 
   # Local OIDC provider (dummy users only). Start with `docker compose --profile auth up -d --wait keycloak`.
   keycloak:
-    image: quay.io/keycloak/keycloak:26.8.2
+    image: quay.io/keycloak/keycloak:26.8.4-2
     profiles: [auth]
     command: ["start-dev", "--import-realm", "--hostname=http://127.0.0.1:8081", "--http-enabled=true", "--health-enabled=true"]
     ports:
